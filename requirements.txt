@@ -1,0 +1,11 @@
+ultralytics>=8.3.0
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+PyYAML>=6.0
+Pillow>=10.0
+opencv-python>=4.9
+tqdm>=4.66
+gradio>=6.0       # tuy chon: giao dien web app.py (da thu voi 6.34)

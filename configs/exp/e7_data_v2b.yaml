@@ -1,0 +1,31 @@
+# E7 (thi nghiem du lieu) = E0 nhung dung dataset v2b (bo hoan toan anh chan dung).
+# Muc dich: do xem anh chan dung trong train co giup ich cho bai toan giao thong khong.
+# Chay voi: --data configs/data_v2b_resolved.yaml
+model: yolov8s.pt
+epochs: 100
+imgsz: 640
+batch: 16
+patience: 30
+workers: 2
+seed: 42
+optimizer: auto
+lr0: 0.01
+lrf: 0.01
+cos_lr: true
+close_mosaic: 15
+weight_decay: 0.0005
+warmup_epochs: 3.0
+amp: true
+deterministic: true
+plots: true
+save: true
+val: true
+mosaic: 1.0
+mixup: 0.0
+scale: 0.5
+translate: 0.1
+fliplr: 0.5
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+notes: "E7: E0 tren dataset v2b (chi anh giao thong, khong co chan dung trong train)"

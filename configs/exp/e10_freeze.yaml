@@ -1,0 +1,33 @@
+# E10 (chong overfit) = E0 + dong bang 10 layer dau (backbone pretrained COCO).
+# Ly do: dataset nho (~550 anh), E0 overfit tu epoch ~70; giu nguyen dac trung COCO,
+# chi hoc neck + head -> it tham so can hoc hon.
+# Khi da chot D*/imgsz/aug: chay voi --data <D*> va --override imgsz=... de ap len cau hinh thang.
+model: yolov8s.pt
+epochs: 100
+imgsz: 640
+batch: 16
+patience: 30
+workers: 2
+seed: 42
+optimizer: auto
+lr0: 0.01
+lrf: 0.01
+cos_lr: true
+close_mosaic: 15
+weight_decay: 0.0005
+warmup_epochs: 3.0
+amp: true
+deterministic: true
+plots: true
+save: true
+val: true
+mosaic: 1.0
+mixup: 0.0
+scale: 0.5
+translate: 0.1
+fliplr: 0.5
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+freeze: 10
+notes: "E10: E0 + freeze 10 layer backbone"

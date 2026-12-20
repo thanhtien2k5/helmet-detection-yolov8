@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dataset (tai rieng, xem data/README.md)
+data/raw/
+data/processed/
+data/derived/
+
+# Ket qua sinh ra khi chay lai
+runs/
+outputs/
+dist/
+archive/
+
+# Duong dan tuyet doi theo may -> sinh bang scripts/make_data_configs.py
+configs/data_*_resolved.yaml
+
+# Trong so: chi giu hai mo hinh cuoi cung (baseline E0 va cai tien E2)
+weights/*
+!weights/e0_s42.pt
+!weights/e2_s42.pt
+!weights/README.md
+*.onnx
+*.engine
+
+.DS_Store
+Thumbs.db

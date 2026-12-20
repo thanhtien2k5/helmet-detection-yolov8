@@ -1,0 +1,8 @@
+device,imgsz,tta,precision,n_images,ms_mean,ms_p95,fps,ms_pre,ms_model,ms_post
+GPU NVIDIA GeForce RTX 3060 Laptop GPU,640,0,fp16,75,11.9,20.2,83.8,1.2,9.4,0.9
+GPU NVIDIA GeForce RTX 3060 Laptop GPU,800,0,fp32,75,12.9,17.5,77.2,2.0,9.6,0.9
+GPU NVIDIA GeForce RTX 3060 Laptop GPU,800,0,fp16,75,16.6,27.0,60.4,2.4,12.4,1.2
+GPU NVIDIA GeForce RTX 3060 Laptop GPU,800,1,fp16,75,31.1,41.7,32.1,2.0,27.7,1.0
+"CPU AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",640,0,fp32,30,75.6,99.5,13.2,1.4,73.0,0.7
+"CPU AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",800,0,fp32,30,111.8,146.0,8.9,2.2,107.8,0.8
+"CPU AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",800,1,fp32,15,249.7,291.8,4.0,2.1,246.1,0.8

@@ -1,0 +1,31 @@
+# E5 = E2 nhung doi YOLOv8s -> YOLOv8m (nhieu tham so hon), batch 6 cho vua GPU T4.
+# Aug giu nhu E2 (aug tuned cua E3 da thua E2 o ngay 2).
+# Chay voi: --data configs/data_v2c_resolved.yaml
+model: yolov8m.pt
+epochs: 100
+imgsz: 800
+batch: 6
+patience: 30
+workers: 2
+seed: 42
+optimizer: auto
+lr0: 0.01
+lrf: 0.01
+cos_lr: true
+close_mosaic: 15
+weight_decay: 0.0005
+warmup_epochs: 3.0
+amp: true
+deterministic: true
+plots: true
+save: true
+val: true
+mosaic: 1.0
+mixup: 0.0
+scale: 0.5
+translate: 0.1
+fliplr: 0.5
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+notes: "E5: YOLOv8m, imgsz 800, batch 6, aug E2"

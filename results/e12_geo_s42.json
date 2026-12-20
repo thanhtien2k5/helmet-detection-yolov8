@@ -1,0 +1,65 @@
+{
+  "exp": "e12_geo",
+  "run_name": "e12_geo_s42",
+  "seed": 42,
+  "model": "yolov8s.pt",
+  "imgsz": 800,
+  "epochs": 100,
+  "batch": 10,
+  "data": "/content/helmet_project/configs/data_v2c_resolved.yaml",
+  "weights": "/content/helmet_project/weights/e12_geo_s42.pt",
+  "train_minutes": 25.12,
+  "config": {
+    "model": "yolov8s.pt",
+    "epochs": 100,
+    "imgsz": 800,
+    "batch": 10,
+    "patience": 30,
+    "workers": 2,
+    "seed": 42,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "lrf": 0.01,
+    "cos_lr": true,
+    "close_mosaic": 15,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "amp": true,
+    "deterministic": true,
+    "plots": true,
+    "save": true,
+    "val": true,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "scale": 0.5,
+    "translate": 0.1,
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "notes": "E12: E2 + chi phep hinh hoc (degrees 10, shear 2, perspective 0.0005)",
+    "degrees": 10.0,
+    "shear": 2.0,
+    "perspective": 0.0005
+  },
+  "test_metrics": {
+    "precision": 0.8563596207457975,
+    "recall": 0.7809584779125185,
+    "map50": 0.81821096297866,
+    "map50_95": 0.5796348630683248,
+    "per_class": {
+      "helmet": {
+        "precision": 0.7509907931387224,
+        "recall": 0.7241379310344828,
+        "map50": 0.7396751084184233,
+        "map50_95": 0.49944980594587296
+      },
+      "no helmet": {
+        "precision": 0.9617284483528727,
+        "recall": 0.8377790247905543,
+        "map50": 0.8967468175388966,
+        "map50_95": 0.6598199201907766
+      }
+    }
+  }
+}

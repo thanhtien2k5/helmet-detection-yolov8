@@ -1,0 +1,13 @@
+split,image,box_idx,action,new_class,x,y,w,h,note
+train,868_jpg.rf.d182cb40a68db35dd2aa507580cdf7b7.jpg,0,set_class,0,,,,,nguoi doi mu bao hiem full-face nhung gan no helmet
+train,152_jpg.rf.b4efa7910c077db937c2d91d5b8107c4.jpg,2,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,192_jpg.rf.459cbfb364e2abe9e544815b4684f3c2.jpg,1,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,262_jpg.rf.277e0d387d278a6a1adfff09ae1d7520.jpg,1,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,262_jpg.rf.277e0d387d278a6a1adfff09ae1d7520.jpg,2,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,380_jpg.rf.0ca10f10ce2a35f33c26380cdb3f053e.jpg,1,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,380_jpg.rf.0ca10f10ce2a35f33c26380cdb3f053e.jpg,2,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,453_jpg.rf.2858a324954d37d8950c97977c7bc85e.jpg,1,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,59_jpg.rf.8ae1697584e610487a3a5f0b289dc47b.jpg,3,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,910_jpg.rf.d5da1f7e58ec3e989e541940be3ec4d7.jpg,1,delete,,,,,,box trung lap IoU>0.85 cung lop
+train,969_jpg.rf.2617542aec45775e8145bb1918dc35d8.jpg,2,delete,,,,,,box trung lap IoU>0.85 cung lop
+valid,303_jpg.rf.34d32ef96acfd497733dbd069774d6a8.jpg,1,delete,,,,,,box trung lap IoU>0.85 cung lop

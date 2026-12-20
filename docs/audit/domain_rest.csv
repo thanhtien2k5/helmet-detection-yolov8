@@ -1,0 +1,17 @@
+split,image,n_boxes,n_nohelmet,max_nh_area,aspect,edge_density
+train,127_jpg.rf.d12ec90fab61a6269e8113d6f5767255.jpg,2,1,0.0079,1.562,0.14
+train,142_jpg.rf.ce0eac87367e86b8ffc1b0d73053cc7f.jpg,2,2,0.0141,1.391,0.1546
+train,210_jpg.rf.dc580d48cfa71157f46b9230ccbf2200.jpg,2,2,0.0604,1.5,0.1002
+train,451_jpg.rf.bb3c044c14e3d9b3f33999aaa5f6c255.jpg,2,2,0.077,0.997,0.1428
+train,480_jpg.rf.f2897a3c8c351922d77f52134eefac1c.jpg,1,1,0.0303,1.779,0.1548
+train,4_jpg.rf.153413950bdb3bab0df3e1deffa814d2.jpg,2,2,0.0203,1.435,0.118
+train,818_jpg.rf.bbf9f9bcd9e86ddac5fa1c30d528a1eb.jpg,1,1,0.0521,1.778,0.1088
+train,840_jpg.rf.40100ed534d1e76c96d24c7ffb59d679.jpg,1,1,0.0489,1.0,0.1533
+train,849_jpg.rf.290952c106bf5874697ade924779d349.jpg,1,1,0.0729,0.667,0.1226
+train,916_jpg.rf.e0a54ae699bd5eaeec04ccb794ee85e7.jpg,2,2,0.0835,1.334,0.112
+train,968_jpg.rf.295ce0f58e882592e273da92fa7c0154.jpg,2,1,0.0154,1.602,0.1588
+train,972_jpg.rf.8a9aecd607116f7639be83179162d2cc.jpg,4,2,0.0137,1.333,0.1476
+valid,185_jpg.rf.f9f2f7f0adfe64a26bf0dc305c1cec07.jpg,1,1,0.0284,1.134,0.1283
+valid,64_jpg.rf.193882cd9ee1aaacf9f3af8dea3a0946.jpg,1,1,0.0094,1.504,0.1281
+valid,834_jpg.rf.511e0137ca62d7aeaf58d3a24b1adb49.jpg,4,4,0.0448,1.6,0.1121
+valid,933_jpg.rf.fa4e17b04c3430ae6ccf57cf9ed40c5e.jpg,2,1,0.0505,1.905,0.11

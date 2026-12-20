@@ -1,0 +1,62 @@
+{
+  "exp": "e2",
+  "run_name": "e2_s0",
+  "seed": 0,
+  "model": "yolov8s.pt",
+  "imgsz": 800,
+  "epochs": 100,
+  "batch": 10,
+  "data": "/content/helmet_project/configs/data_v2c_resolved.yaml",
+  "weights": "/content/helmet_project/weights/e2_s0.pt",
+  "train_minutes": 23.45,
+  "config": {
+    "model": "yolov8s.pt",
+    "epochs": 100,
+    "imgsz": 800,
+    "batch": 10,
+    "patience": 30,
+    "workers": 2,
+    "seed": 42,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "lrf": 0.01,
+    "cos_lr": true,
+    "close_mosaic": 15,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "amp": true,
+    "deterministic": true,
+    "plots": true,
+    "save": true,
+    "val": true,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "scale": 0.5,
+    "translate": 0.1,
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "notes": "E2: imgsz 800, batch 10"
+  },
+  "test_metrics": {
+    "precision": 0.8357510380907441,
+    "recall": 0.7740714561751437,
+    "map50": 0.803922557689135,
+    "map50_95": 0.5869446384930197,
+    "per_class": {
+      "helmet": {
+        "precision": 0.76945481074941,
+        "recall": 0.7481429123502874,
+        "map50": 0.7180444195784659,
+        "map50_95": 0.5534514106193422
+      },
+      "no helmet": {
+        "precision": 0.9020472654320782,
+        "recall": 0.8,
+        "map50": 0.8898006957998041,
+        "map50_95": 0.6204378663666972
+      }
+    }
+  }
+}

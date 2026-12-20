@@ -1,0 +1,5 @@
+exp,mô tả,mAP50-95,Δ so với E2,mAP50,helmet,no helmet
+e2,nền: E2,0.6004,0.0,0.8306,0.5472,0.6536
+e3,E3 đầy đủ (mosaic .8 + mixup + scale + translate + hình học),0.5816,-0.0188,0.8148,0.483,0.6803
+e12_geo,E2 + chỉ hình học,0.5796,-0.0208,0.8182,0.4994,0.6598
+e13_nogeo,E3 bỏ hình học,0.5812,-0.0192,0.7988,0.5491,0.6134
